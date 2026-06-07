@@ -179,6 +179,7 @@ def main():
     # 检查 CUDA 可用性
     if not torch.cuda.is_available():
         raise RuntimeError("CUDA 不可用，请在有 GPU 的环境下运行")
+    torch.cuda.set_device(7)
     device = torch.device("cuda")
     print(f"运行设备: {torch.cuda.get_device_name(device)}")
 
